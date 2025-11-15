@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KelasKita - Kontak</title>
+  <link rel="stylesheet" href="web.css" />
+</head>
+<body>
+
+<header class="main-header">
+  <div class="title-container">
+    <div class="logo-space"></div>
+    <div class="title-subtitle">
+      <h1 class="title">KelasKita</h1>
+      <div class="subtitle">Hubungi Kami</div>
+    </div>
+  </div>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="hall1.html">Pentingnya Sekolah</a></li>
+      <li><a href="hall2.html">Dampak</a></li>
+      <li><a href="hall3.html">Berita</a></li>
+      <li><a href="hall4.html">Program</a></li>
+      <li><a href="hall5.html" class="active" aria-current="page">Kontak</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="marquee-container">
+  <span class="marquee-text">Hubungi kami untuk bergabung, menjadi relawan, atau berkontribusi.</span>
+</div>
+
+<div class="wrapper">
+  <aside class="sidebar">
+    <ul>
+      <li><a href="#hubungi">Hubungi</a></li>
+      <li><a href="#alamat">Alamat</a></li>
+      <li><a href="#form">Form Kontak</a></li>
+    </ul>
+  </aside>
+
+  <main id="main" class="content-area" tabindex="0">
+    <section id="hubungi" class="content-section">
+      <h2>Hubungi Kami</h2>
+      <p>Untuk donasi dan relawan, kirim email atau telepon. Kami respons cepat selama jam kerja.</p>
+      <p><strong>Email</strong> kelaskita.edu@gmail.com</p>
+      <p><strong>Telepon</strong> +62 812 3456 7890</p>
+    </section>
+
+    <section id="alamat" class="content-section">
+      <h2>Alamat</h2>
+      <p>Kantor Pusat KelasKita</p>
+      <p>Jl. Pendidikan No.12, Timika, Papua Tengah</p>
+    </section>
+
+    <section id="form" class="content-section">
+      <h2>Form Kontak</h2>
+      <form action="mailto:kelaskita.edu@gmail.com" method="post" enctype="text/plain">
+        <label class="small">Nama</label>
+        <input type="text" name="Nama" required />
+        <label class="small">Email</label>
+        <input type="email" name="Email" required />
+        <label class="small">Pesan</label>
+        <textarea name="Pesan" rows="5" required></textarea>
+        <button class="btn" type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+</div>
+
+<footer class="footer">© 2025 KelasKita</footer>
+
+</body>
+</html>
